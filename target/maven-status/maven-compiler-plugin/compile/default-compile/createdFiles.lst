@@ -1,0 +1,5 @@
+com\supnum\td1\Td1Application.class
+com\supnum\td1\entity\Server.class
+com\supnum\td1\service\ServerService.class
+com\supnum\td1\controller\ServerController.class
+com\supnum\td1\repository\ServerRepository.class
